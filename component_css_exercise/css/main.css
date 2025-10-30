@@ -231,6 +231,11 @@ body {
   margin-top: 50px;
 }
 
+/* Stack Pancake menu items one per row on the menu page only */
+.pancake_menu .menu_item {
+  width: 100%;
+}
+
 /* メニューアイテムコンポーネント */
 .menu_list {
   display: flex;
